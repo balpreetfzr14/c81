@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>
+            mapping
+        </title>
+    </head>
+    <body>
+        <h1>Mapping</h1>
+        <p id="one"></p>
+        <script>
+            var numbers =[ 5,3,7,1];
+            function cube(x){
+                return x * x * x;
+            }
+            var cubenumbers = numbers.map(cube);
+            document.getElementById("one").innerHTML = cubenumbers
+        </script>
+    </body>
+</html>

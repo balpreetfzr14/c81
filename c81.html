@@ -1,0 +1,25 @@
+<html>
+    <head>
+        <title>
+            sorting
+        </title>
+    </head>
+    <body>
+        <h1>Sorting</h1>
+        <button onclick="ascending()">Ascending</button>
+        <button onclick="descending()">Descending</button>
+        <p id="one"></p>
+        <script>
+            var numbers = [5,6,1,21,32,13,19,43,2,8];
+            document.getElementById("one").innerHTML = numbers;
+            function ascending(){
+                numbers.sort(function(a,b){return a-b});
+                document.getElementById("one").innerHTML = numbers;
+            }
+            function descending(){
+                numbers.sort(function(a,b){return b-a});
+                document.getElementById("one").innerHTML = numbers;
+            }
+        </script>
+    </body>
+</html>

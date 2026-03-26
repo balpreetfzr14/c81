@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>
+            evaluation of expressions
+        </title>
+    </head>
+    <body>
+        <h1>Evaluation of Expressions</h1>
+        <p id="one"></p>
+        <button onclick="cal()" >Evaluate  </button>
+        <script>
+            function cal(){
+                var a = 10;
+                var b = 15;
+                var c = eval("a * b + 5") + "<br>";
+                    var d = eval("a + b * 5") + "<br>";
+                        var e = eval("a + b ^ 5") + "<br>";
+                document.getElementById("one").innerHTML = c + d + e;
+            }
+        </script>
+    </body>
+</html>
